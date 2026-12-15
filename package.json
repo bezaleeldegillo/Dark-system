@@ -1,0 +1,22 @@
+{
+  "name": "darksystem",
+  "version": "1.0.0",
+  "description": "PHP 8.1+, PDO, Bootstrap 5, MySQL/MariaDB app based on the supplied FRS and ERD.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "php -S 0.0.0.0:8000"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bezaleeldegillo/Dark-system.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/bezaleeldegillo/Dark-system/issues"
+  },
+  "homepage": "https://github.com/bezaleeldegillo/Dark-system#readme"
+}

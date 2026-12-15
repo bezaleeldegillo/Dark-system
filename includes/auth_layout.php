@@ -1,9 +1,9 @@
 <?php
-function auth_shell_start(string $heading,string $description='',bool $showThemeToggle=true):void
+function auth_shell_start(string $heading,string $description='',bool $showThemeToggle=false):void
 {
 ?>
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -11,8 +11,7 @@ function auth_shell_start(string $heading,string $description='',bool $showTheme
 <meta name="robots" content="noindex,nofollow">
 <title><?=h($heading)?> | Capstone Defense</title>
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-<script>try{document.documentElement.dataset.theme=localStorage.getItem("capstone-theme")==="dark"?"dark":"light"}catch(e){document.documentElement.dataset.theme="light"}</script>
-<link href="assets/css/app.css?v=compact-menu-12" rel="stylesheet">
+<link href="assets/css/app.css?v=group-listing-16" rel="stylesheet">
 </head>
 <body class="auth-bg">
 <?php if($showThemeToggle):?><button class="theme-switch auth-theme-toggle" type="button" role="switch" data-theme-toggle aria-checked="false" aria-label="Switch to dark mode"><span class="theme-switch-track" aria-hidden="true"><span class="theme-switch-thumb"><span data-theme-icon></span></span></span></button><?php endif;?>

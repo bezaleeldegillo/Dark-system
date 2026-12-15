@@ -14,7 +14,7 @@ function layout(string $title,string $p):void
 <title><?=h($title)?></title>
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 <script>try{document.documentElement.dataset.theme=localStorage.getItem("capstone-theme")==="dark"?"dark":"light"}catch(e){document.documentElement.dataset.theme="light"}</script>
-<link href="assets/css/app.css?v=compact-menu-12" rel="stylesheet">
+<link href="assets/css/app.css?v=panel-checklist-17" rel="stylesheet">
 </head>
 <body>
 <nav class="navbar topbar">
