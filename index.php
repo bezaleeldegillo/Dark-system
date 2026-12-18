@@ -11,6 +11,7 @@ if ($page === '') {
 
 $routes = [
     'login' => 'modules/auth/login.php',
+    'register' => 'modules/auth/register.php',
     'forgot_password' => 'modules/auth/forgot_password.php',
     'reset_password' => 'modules/auth/reset_password.php',
     'logged_out' => 'modules/auth/logged_out.php',

@@ -1,0 +1,31 @@
+/* Left sidebar menu. Loaded after app.css. On phones it becomes a top bar with a menu button. */
+body.has-sidebar{padding-left:250px}
+.side-nav{position:fixed;top:0;bottom:0;left:0;z-index:1030;width:250px;display:flex;flex-direction:column;overflow-y:auto;background:linear-gradient(180deg,var(--brand-red-deep),var(--brand-red));border-right:3px solid var(--brand-gold)}
+.side-head{display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding:1rem .9rem;border-bottom:1px solid #ffffff2e}
+.side-brand{display:flex;align-items:center;gap:.65rem;min-width:0;color:#fff;font-weight:700;line-height:1.2;text-decoration:none}
+.side-brand:hover,.side-brand:focus-visible{color:#ffe07a}
+.side-brand img{flex:0 0 44px;width:44px;height:44px;border-radius:50%;background:#fff}
+.side-body{flex:1 1 auto;display:flex!important;flex-direction:column;min-height:0}
+.side-links{display:flex;flex-direction:column;gap:.2rem;padding:.9rem .7rem}
+.side-link{display:block;padding:.62rem .85rem;border-radius:.4rem;color:#fff3d0;font-size:.95rem;text-decoration:none}
+.side-link:hover,.side-link:focus-visible{background:#ffffff1a;color:#ffdf79}
+.side-link.active{background:#ffffff20;color:#ffe07a;box-shadow:inset 3px 0 0 var(--brand-gold)}
+.side-user{margin-top:auto;padding:.9rem;border-top:1px solid #ffffff2e}
+.side-user-info{display:flex;align-items:center;gap:.65rem;margin-bottom:.75rem;min-width:0}
+.side-avatar{flex:0 0 40px;display:grid;width:40px;height:40px;place-items:center;border-radius:50%;background:var(--brand-gold);color:var(--brand-red-deep);font-weight:700}
+.side-user-meta{display:flex;flex-direction:column;min-width:0;color:#fff9e9;line-height:1.25}
+.side-user-meta strong{font-size:.92rem;overflow-wrap:anywhere}
+.side-user-meta span{color:#ffe9b8;font-size:.8rem}
+.side-user-tools{display:flex;align-items:center;justify-content:space-between;gap:.6rem}
+@media(max-width:991px){
+  body.has-sidebar{padding-left:0;padding-top:68px}
+  .side-nav{right:0;bottom:auto;width:auto;max-height:100dvh;border-right:0;border-bottom:3px solid var(--brand-gold)}
+  .side-head{min-height:68px;padding:.55rem .8rem;border-bottom:0}
+  .side-body{display:block;overflow-y:auto;max-height:calc(100dvh - 71px)}
+  .side-body:not(.show){display:none!important}
+  .side-body.show,.side-body.collapsing{display:flex!important}
+}
+@media(max-width:575px){
+  .side-brand{font-size:.95rem}
+  .side-brand img{flex-basis:38px;width:38px;height:38px}
+}
